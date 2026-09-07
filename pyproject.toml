@@ -2,7 +2,7 @@
 name = "python-project-template"
 version = "0.0.1"
 description = "A template for python-based research project"
-authors = ["Haofei Yu <yuhaofei44@gmail.com>"]
+authors = ["Fenghai Li <maxmeetsli@gmail.com>"]
 license = "Apache 2.0 License"
 readme = "README.md"
 packages = [
